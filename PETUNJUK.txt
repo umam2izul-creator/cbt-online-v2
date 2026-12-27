@@ -1,0 +1,18 @@
+CBT ONLINE - PROTOTIPE V2
+
+CARA MASUK (uji coba lokal):
+1. Ekstrak file ZIP.
+2. Buka folder cbt-online-v2.
+3. Buka index.html menggunakan Chrome.
+4. Pilih Administrator.
+5. Klik tombol 'Isi akun demo otomatis'.
+6. Klik 'Masuk ke Dashboard'.
+
+Akun demo:
+Administrator: admin / demo123
+Guru: guru / demo123
+Siswa: siswa / demo123
+
+Jika tidak bisa masuk, pastikan membuka index.html, bukan file ZIP atau file CSS/JS.
+
+CATATAN: Ini masih prototipe offline. Login belum memakai server dan database. Jangan gunakan untuk ujian resmi.
